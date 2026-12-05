@@ -1,0 +1,23 @@
+[package]
+name = "tuneross-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Real-time and offline SoundFont/AudioClip synthesis, Expression engine, DSP FX chain, export, and audio analysis."
+
+[dependencies]
+tuneross-core = { path = "../tuneross-core" }
+rustysynth = "1.3"
+cpal = "0.15"
+rtrb = "0.3"
+symphonia = { version = "0.5", features = ["wav", "ogg", "vorbis", "mp3", "flac", "pcm"] }
+hound = "3.5"
+midly = "0.5"
+ebur128 = "0.1"
+rustfft = "6.2"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+mp3lame-encoder = "0.3"
+vorbis_rs = "0.5"
+audiopus = "0.3.0-rc.0"
+ogg = "0.9"

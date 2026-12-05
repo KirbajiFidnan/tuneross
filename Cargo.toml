@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = [
+    "rossframework",
+    "crates/tuneross-core",
+    "crates/tuneross-audio",
+    "crates/tuneross-app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"

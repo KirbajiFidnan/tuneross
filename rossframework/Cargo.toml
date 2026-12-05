@@ -1,0 +1,23 @@
+[package]
+name = "rossframework"
+version = "0.1.0"
+edition = "2021"
+description = "Reusable desktop creative-app UI shell: dockable/floatable panels, 3-slice top bar, banner strip, and flat dark style system on egui + wgpu + winit."
+license = "MIT"
+
+[lib]
+name = "rossframework"
+path = "src/lib.rs"
+
+[dependencies]
+dirs = "6.0.0"
+egui = "0.36.2"
+egui-wgpu = "0.36.2"
+egui-winit = "0.36.2"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "bmp"] }
+png = "0.18.1"
+pollster = "1.0.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+wgpu = "30.0.1"
+winit = "0.30.13"

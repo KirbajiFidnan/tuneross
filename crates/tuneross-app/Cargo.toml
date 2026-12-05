@@ -1,0 +1,16 @@
+[package]
+name = "tuneross-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Tuneross desktop DAW built on Rossframework, tuneross-core, and tuneross-audio."
+
+[[bin]]
+name = "tuneross"
+path = "src/main.rs"
+
+[dependencies]
+rossframework = { path = "../../rossframework" }
+tuneross-core = { path = "../tuneross-core" }
+tuneross-audio = { path = "../tuneross-audio" }
+rfd = "0.15"

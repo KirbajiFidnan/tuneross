@@ -1,0 +1,9 @@
+target/
+/dist/
+/graphify-out/
+/.agents/
+**/*.rs.bk
+*.tuneross
+*.wav
+*.mid
+PLAN.md
